@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Carrito de compras</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<h1>Mi carrito</h1>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="pedido.html">Pedido</a>
+    <a href="precios.html">Precios</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+</nav>
+
+<h2>Productos agregados</h2>
+
+<ul id="lista"></ul>
+
+<h2 id="total">Total: $0</h2>
+
+<button onclick="vaciar()">Vaciar carrito</button>
+
+<br><br>
+
+<button onclick="generarTicket()">Generar ticket</button>
+
+<div id="ticket">
+
+    <h2>Brillitos & Más</h2>
+
+    <h3>Ticket de compra</h3>
+
+    <p id="fecha"></p>
+
+    <div id="detalle"></div>
+
+    <h3 id="totalTicket"></h3>
+
+    <p>¡Gracias por tu compra!</p>
+
+</div>
+
+<br>
+
+
+
+<br><br>
+
+<a href="productos.html">Regresar a productos</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>

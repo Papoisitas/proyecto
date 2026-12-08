@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Productos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<h1>Nuestros productos</h1>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="pedido.html">Pedido</a>
+    <a href="precios.html">Precios</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+</nav>
+
+<div class="producto">
+
+    <h2>Pulsera</h2>
+    <img src="pulsera.jpg">
+    <p>Precio: $25</p>
+
+    <input type="number" id="cantidad1" value="1" min="1">
+
+    <button onclick="agregar('Pulsera', 25, 'cantidad1')">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<div class="producto">
+
+    <h2>Collar</h2>
+    <img src="collar.jpg">
+    <p>Precio: $40</p>
+
+    <input type="number" id="cantidad2" value="1" min="1">
+
+    <button onclick="agregar('Collar', 40, 'cantidad2')">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<div class="producto">
+
+    <h2>Aretes</h2>
+    <img src="aretes.jpg">
+    <p>Precio: $20</p>
+
+    <input type="number" id="cantidad3" value="1" min="1">
+
+    <button onclick="agregar('Aretes', 20, 'cantidad3')">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<div class="producto">
+
+    <h2>Llavero</h2>
+    <img src="llavero.jpg">
+    <p>Precio: $30</p>
+
+    <input type="number" id="cantidad4" value="1" min="1">
+
+    <button onclick="agregar('Llavero', 30, 'cantidad4')">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<br>
+
+<a href="carrito.html">Ver mi carrito</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
